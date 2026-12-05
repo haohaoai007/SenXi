@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+dist/
+*.dmg
+*.app
+*.xcuserdata
+DerivedData/
+push_to_github.bat
+preview.html
