@@ -16,7 +16,8 @@ public enum CitySearchService {
             }
         }
 
-        async let omResults = searchOpenMeteo(cleaned)
+        let cleanedQuery = cleaned
+        async let omResults = searchOpenMeteo(cleanedQuery)
         async let osmResults = searchNominatim(raw)
 
         let combined = await omResults + osmResults

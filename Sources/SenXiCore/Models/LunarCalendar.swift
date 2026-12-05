@@ -48,7 +48,7 @@ public enum LunarCalendar {
 
     public static func lunarDateString(for date: Date = Date()) -> String {
         let cal = Calendar(identifier: .chinese)
-        let comps = cal.dateComponents([.month, .day, .isLeapMonth], from: date)
+        let comps = cal.dateComponents([.month, .day], from: date)
         let m = comps.month ?? 1
         let d = comps.day ?? 1
         let leapPrefix = (comps.isLeapMonth == true) ? "闰" : ""
